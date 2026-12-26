@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>海岸兜风 3D · Coastal Drive</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="stage" class="stage"></div>
+
+  <!-- Static first-screen skeleton visible before JS executes -->
+  <div id="boot-screen" class="boot-screen" aria-label="加载中">
+    <div class="boot-title">COASTAL DRIVE</div>
+    <div class="boot-sub">晴昼海岸 · 3D 兜风加载中</div>
+  </div>
+
+  <!-- Minimal top capsule HUD -->
+  <div class="hud-top">
+    <div class="hud-pill hud-metrics">
+      <span id="hud-speed" class="hud-speed">107</span>
+      <span class="hud-unit">km/h</span>
+      <span class="hud-sep">·</span>
+      <span id="hud-dist" class="hud-dist">0.0 km</span>
+    </div>
+    <div class="hud-actions">
+      <button id="btn-time" type="button" class="hud-pill hud-btn">晴昼</button>
+      <button id="btn-sound" type="button" class="hud-pill hud-btn">♫ OFF</button>
+    </div>
+  </div>
+
+  <!-- Minimal bottom SLIDE steer bar -->
+  <div class="hud-bottom" aria-hidden="true">
+    <div class="slide-track">
+      <span class="slide-label">◄ SLIDE ►</span>
+      <div id="slide-thumb" class="slide-thumb"></div>
+    </div>
+  </div>
+
+  <div id="context-banner" class="status-banner"></div>
+  <div id="fallback-banner" class="status-banner"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
